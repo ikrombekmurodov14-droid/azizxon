@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Vazifalar Ro'yxati Dasturi</title>
+    <!-- CSS faylini ulash -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Asosiy quti (Konteyner) -->
+    <div class="container">
+        <div class="todo-app">
+            <h2>Vazifalar ro'yxati <img src="images/icon.png" alt="Belgi"></h2>
+
+            <!-- 2-qadam: Matn kiritish maydoni va Tugma -->
+            <div class="row">
+                <input type="text" id="input-box" placeholder="Vazifangizni yozing...">
+                <!-- Tugma bosilganda addTask funksiyasi ishlaydi -->
+                <button onclick="addTask()">Qo'shish</button>
+            </div>
+
+            <!-- 3-qadam: Vazifalar saqlanadigan ro'yxat -->
+            <ul id="list-container">
+                <!-- Boshlang'ich holatda ro'yxat bo'sh bo'ladi. -->
+                <!-- Yangi elementlar (li) JavaScript orqali qo'shiladi. -->
+            </ul>
+        </div>
+    </div>
+    <!-- JavaScript faylini ulash -->
+    <script src="s.js"></script>
+</body>
+</html>
